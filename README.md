@@ -1,8 +1,10 @@
 ### Hi there 👋
 
-I'm Rob, a Software Engineer specialising in Backend Web Development. I have over 10 years of industry experience working with NGOs, public sector research, corporate software R&D, consumer and sales tech. I've also worked as a Data Engineer before and I'm well versed in cloud technologies.
+I'm Rob, a Senior Engineering Manager specialising in backend systems, cloud-native architecture, and platform engineering. 
 
-More recently I've taken on leadership responsibilities and I've enjoyed leading a team of talented software engineers working across backend, mobile, web and infrastructure.
+Over the past decade, I've built high-throughput services and data pipelines across consumer tech, early-stage startups, enterprise R&D, and global humanitarian field operations.
+
+Currently, I lead the Core Platform team at Muzz—managing engineers across backend, infrastructure, mobile, data, and QA while remaining hands-on in Go, Terraform, and Kubernetes.
 
 #### 🦾 My preferred tech stack
 
